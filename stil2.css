@@ -1,0 +1,80 @@
+@charset "utf-8";
+
+@font-face {
+  font-family: "RokoFranjic";
+  src: url("fonts/RokoFranjic.ttf") format(truetype);
+}
+
+p {
+    color: black;
+    font-family: Constantia, "Lucida Bright", "DejaVu Serif", Georgia, serif;
+    font-size: 16px;
+    line-height: 20px;
+    width: 90%;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 15px;
+    margin: 10px auto;
+}
+
+h1 {
+    font-family: RokoFranjic;
+    color: rgb(0, 47, 255);
+    text-align: center;
+}
+
+h2 {
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: rgb(0, 47, 255);
+    text-align: center;
+    }
+
+.pozadina {
+    background-image: url("slike2/slika4.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.novi_blok {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    margin: 30px auto;
+    width: 80%;
+    text-align: center;
+    border-radius: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+video {
+    max-width: 100%;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+a:link, a:visited {
+    color: black;
+    background-color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: darkgray;
+}
